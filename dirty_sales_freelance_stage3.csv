@@ -1,0 +1,126 @@
+order_id,date,customer_id,category,quantity,unit_price,discount,city,payment_method
+T0106,2026-01-06,C021,Laptop,3,8000000,10,Semarang,Cash
+T0018,07/02/2026,C012,Accessories,1,200000,15,Semarang,Cash
+T0064,23/01/2026,C035,Accessories,1,500000,0,Surabaya,Cash
+T0065,2026-01-15,C034,Accessories,2,75000,15,Jakarta,E-Wallet
+T0104,2026-03-23,C014,Laptop,1,7500000,5,Bandung,Cash
+T0050,2026-02-02,C027,Laptop,1,6500000,0,Yogyakarta,Bank Transfer
+T0013,2026-03-08,C031,Accessories,1,150000,5,Semarang,Bank Transfer
+T0078,2026-01-27,C014,Accessories,2,500000,5,BANDUNG ,Credit Card
+T0027,2026-02-18,C034,Monitor,1,2200000,0,Jakarta,Bank Transfer
+T0107,2026-03-27,C021,Laptop,2,12000000,0,Semarang,E-Wallet
+T0054,2026-01-08,C005,Monitor,3,2500000,0,Semarang,Bank Transfer
+T0041,2026-01-18,C004,Monitor,2,1800000,10,Surabaya,E-Wallet
+T0014,2026-03-09,C006,Laptop,2,7500000,20,Semarang,Cash
+T0115,2026-02-18,C016,Monitor,1,2500000,20,Surabaya,Bank Transfer
+T0060,2026-02-11,C024,Monitor,3,2200000,0,Yogyakarta,Cash
+T0002,2026-01-24,C016,Accessories,1,75000,10,Surabaya,Bank Transfer
+T0032,2026-01-16,C035,Accessories,4,500000,15,Surabaya,Bank Transfer
+T0075,2026-01-17,C023,Monitor,1,2500000,10,Yogyakarta,Credit Card
+T0071,2026-03-27,C020,Laptop,2,9500000,20,Bandung,Credit Card
+T0114,2026-02-26,C036,Laptop,1,7500000,0,Yogyakarta,Cash
+T0040,2026-01-08,C010,Laptop,4,12000000,5,Jakarta,Cash
+T0026,2026-01-06,C015,Accessories,3,250000,15,SEMARANG ,E-Wallet
+T0043,2026-02-18,C030,Laptop,1,8000000,0,Bandung,E-Wallet
+T0023,2026-02-27,C037,Monitor,1,2200000,20,Yogyakarta,E-Wallet
+T0109,2026-01-06,C014,Laptop,4,12000000,5,Bandung,E-Wallet
+T0076,2026-02-23,C037,Monitor,1,2200000,15,Yogyakarta,Credit Card
+T0089,2026-03-28,C009,Accessories,1,250000,15,Jakarta,Bank Transfer
+T0011,2026-01-11,C007,Accessories,,150000,15,Surabaya,E-Wallet
+T0072,2026-02-17,C021,Laptop,1,8000000,20,Semarang,Credit Card
+T0086,2026-02-15,C020,Laptop,3,9500000,10,Bandung,Credit Card
+T0092,01/03/2026,C009,Accessories,1,250000,0,Jakarta,E-Wallet
+T0082,2026-01-10,C026,Monitor,2,3200000,5,Jakarta,Bank Transfer
+T0059,2026-01-01,C015,Monitor,2,3200000,5,Semarang,Bank Transfer
+T0021,2026-02-11,C034,Laptop,4,7500000,0,Jakarta,Cash
+T0066,2026-01-31,C035,Laptop,1,8000000,0,Surabaya,E-Wallet
+T0028,2026-02-07,C009,Laptop,1,9500000,0,Jakarta,Credit Card
+T0029,2026-02-27,C027,Laptop,4,,10,Yogyakarta,Credit Card
+T0100,2026-02-22,C004,Laptop,2,7500000,15,Surabaya,Credit Card
+T0004,03/02/2026,C004,Monitor,1,3200000,5,Surabaya,Bank Transfer
+T0058,2026-02-13,C027,Accessories,4,250000,0,Yogyakarta,E-Wallet
+T0068,2026-01-28,C006, laptop ,1,12000000,10,Semarang,E-Wallet
+T0038,2026-01-29,C003,Monitor,4,2500000,10,Yogyakarta,E-Wallet
+T0110,2026-02-06,C025,Laptop,1,6500000,5,Semarang,E-Wallet
+T0012,2026-02-03,C017,Laptop,1,12000000,10,Bandung,Bank Transfer
+T0087,2026-01-01,C040,Accessories,2,200000,15,Yogyakarta,E-Wallet
+T0056,2026-01-06,C040,Monitor,2,3200000,0,Yogyakarta,Bank Transfer
+T0077,2026-02-28,C024,Accessories,1,75000,5,Yogyakarta,E-Wallet
+T0035,2026-03-27,C034,Laptop,4,9500000,0,Jakarta,Cash
+T0073,2026-02-17,C003,Accessories,1,250000,0,Yogyakarta,
+T0015,2026-02-04,C003,Laptop,4,9500000,10,Yogyakarta,Credit Card
+T0044,2026-03-18,C023,Monitor,1,3200000,,Yogyakarta,E-Wallet
+T0020,2026-02-26,C005,Accessories,1,350000,20,Semarang,Credit Card
+T0051,2026-01-08,C008,Monitor,2,2200000,10,Semarang,E-Wallet
+T0080,2026-01-16,C022,Laptop,1,7500000,15,Semarang,E-Wallet
+T0061,2026-02-04,C023,Laptop,2,7500000,20,Yogyakarta,Cash
+T0053,2026-03-05,C026,Monitor,2,1800000,0,Jakarta, credit card 
+T0069,2026-01-07,C036,Monitor,3,2200000,5,Yogyakarta,E-Wallet
+T0055,2026-02-18,C026,Laptop,4,6500000,0,Jakarta,E-Wallet
+T0120,invalid,C037,Laptop,2,6500000,0,Yogyakarta,E-Wallet
+T0001,2026-02-23,C006,Monitor,2,2200000,15,Semarang,Credit Card
+T0024,2026-01-14,C024,Monitor,2,1800000,0,Yogyakarta,E-Wallet
+T0003,2026-03-26,C008,Monitor,2,1800000,0,Semarang,E-Wallet
+T0022,2026-01-23,C038,Accessories,1,75000,0,Jakarta,Credit Card
+T0008,2026-03-10,C024,Monitor,1,2200000,10,Yogyakarta,Cash
+T0084,2026-03-12,C036,Accessories,1,350000,0,Yogyakarta,Cash
+T0091,2026-01-27,C031,Accessories,2,200000,125,Semarang,E-Wallet
+T0098,2026-03-19,C035,Monitor,1,2200000,0,Surabaya,Cash
+T0045,2026-02-24,C009,Laptop,3,9500000,20,JAKARTA ,Credit Card
+T0101,2026-03-30,C021, accessories ,2,250000,0,Semarang,E-Wallet
+T0025,2026-02-10,C015,Accessories,1,500000,10,Semarang,Bank Transfer
+T0085,2026-03-15,C037,Accessories,-2,250000,10,Yogyakarta,Cash
+T0117,2026-03-28,C034,Accessories,1,75000,5,Jakarta,Bank Transfer
+T0010,2026-01-21,C037,Monitor,2,2500000,20,Yogyakarta, bank transfer 
+T0067,2026-02-03,C018,Accessories,4,200000,20,Jakarta,Bank Transfer
+T0049,2026-02-10,C005,Laptop,3,9500000,0,Semarang,Credit Card
+T0057,2026-02-04,C040,Laptop,1,7500000,20,,Cash
+T0006,2026-02-26,C012, monitor ,1,2500000,0,Semarang,E-Wallet
+T0093,2026-02-09,C029,Laptop,4,8000000,20,Surabaya, cash 
+T0113,2026-03-25,C002,Monitor,1.5,1800000,15,Bandung,E-Wallet
+T0103,2026-02-20,C001,Monitor,1,2200000,20,Surabaya,Credit Card
+T0009,2026-03-27,C004,Monitor,1,2200000,20,SURABAYA ,Credit Card
+T0105,2026-02-30,C028,Accessories,1,350000,15,Surabaya,Bank Transfer
+T0047,2026-02-01,C019,Accessories,2,75000,15,Semarang,E-Wallet
+T0061,2026-02-04,C023,Laptop,2,7500000,20,Yogyakarta,Cash
+T0039,2026-02-08,C039, monitor ,4,1800000,5,Semarang,E-Wallet
+T0081,2026-01-03,C017,Monitor,1,2500000,5,Bandung,E-Wallet
+T0070,2026-02-16,C008,Monitor,2,2500000,20,Semarang,Credit Card
+T0046,2026-03-15,C033,Accessories,2,75000,15,Semarang,Cash
+T0097,2026-02-27,C007,Accessories,1,150000,5,Surabaya,E-Wallet
+T0019,2026-02-15,C021,Accessories,2,200000,5,Semarang,Bank Transfer
+T0095,2026-02-07,C008,Laptop,1,7500000,5,Semarang,E-Wallet
+T0017,2026-03-07,C015, monitor ,1,1800000,15,Semarang,Cash
+T0030,2026-03-16,C024,Laptop,2,12000000,20,Yogyakarta,Cash
+T0031,2026-01-20,C028,Accessories,3,150000,5,Surabaya,Cash
+T0116,2026-02-03,C008,Accessories,50,200000,0,Semarang,Bank Transfer
+T0090,2026-02-27,C038,Accessories,2,200000,5,Jakarta,Credit Card
+T0111,2026-01-27,C023,Monitor,4,2500000,0,Yogyakarta,Bank Transfer
+T0088,2026-01-07,C020,Accessories,4,200000,0,Bandung,Cash
+T0008,2026-03-10,C024,Monitor,1,2200000,10,Yogyakarta,Cash
+T0036,30/01/2026,C008,Monitor,1,2200000,0,Semarang,Bank Transfer
+T0042,2026-03-08,C003,Laptop,3,6500000,0,Yogyakarta,Bank Transfer
+T0102,2026-01-23,C010,Monitor,2,2500000,0,Jakarta,Bank Transfer
+T0033,2026-01-31,C010,Laptop,1,6500000,10,Jakarta,Bank Transfer
+T0096,2026-03-21,C015,Monitor,2,2500000,10,Semarang,Credit Card
+T0048,2026-02-27,C006,Monitor,4,3200000,5,Semarang,Credit Card
+T0031,2026-01-20,C028,Accessories,3,150000,5,Surabaya,Cash
+T0081,2026-01-03,C017,Monitor,2,2500000,5,Bandung,E-Wallet
+T0063,2026-01-17,C006,Accessories,4,250000,20,Semarang,Bank Transfer
+T0034,2026-03-26,C005,Laptop,3,8000000,0,Semarang,Credit Card
+T0118,2026-03-01,C032,Laptop,4,9500000,15,Bandung,Credit Card
+T0094,2026-01-12,C034,Laptop,1,9500000,0,Jakarta,Bank Transfer
+T0119,2026-03-14,C005,,2,150000,10,Semarang,Bank Transfer
+T0037,2026-02-13,C013,Accessories,2,250000,0,Surabaya,Credit Card
+T0083,2026-02-25,C014,Monitor,2,3200000,15,Bandung,E-Wallet
+T0108,2026-01-22,C008,Monitor,1,0,0,Semarang,Credit Card
+T0112,2026-01-04,C027,Accessories,4,200000,0,Yogyakarta,Cash
+T0062,2026-02-24,C010,Monitor,2,1800000,0,Jakarta,Credit Card
+T0005,2026-01-17,C027,Laptop,4,6500000,10,Yogyakarta,E-Wallet
+T0079,2026-01-23,C010,Accessories,1,500000,10,Jakarta,Bank Transfer
+T0074,2026-02-20,C017,Accessories,1,250000,15,Bandung,Bank Transfer
+T0052,2026-02-23,C035,Monitor,1,2200000,20,Surabaya,Credit Card
+T0021,2026-02-11,C034,Laptop,5,7500000,0,Jakarta,Cash
+T0016,2026-02-27,C001,Monitor,2,2500000,10,Surabaya,Cash
+T0099,2026-03-23,C011,Accessories,1,200000,15,Bandung,Bank Transfer
+T0007,2026-02-28,C040,Laptop,1,8000000,0,Yogyakarta,Bank Transfer
