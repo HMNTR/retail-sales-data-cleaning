@@ -1,0 +1,15 @@
+order_id,date,customer_id,category,quantity,unit_price,discount,city,payment_method,quality_status,quality_note
+T0011,2026-01-11,C007,Accessories,,150000,15,Surabaya,E-Wallet,ERROR,Missing quantity
+T0021,2026-02-11,C034,Laptop,4,7500000,0,Jakarta,Cash,ERROR,Conflicting duplicate
+T0029,2026-02-27,C027,Laptop,4,,10,Yogyakarta,Credit Card,ERROR,Missing unit_price
+T0044,2026-03-18,C023,Monitor,1,3200000,,Yogyakarta,E-Wallet,ERROR,Missing discount
+T0120,invalid,C037,Laptop,2,6500000,0,Yogyakarta,E-Wallet,ERROR,Invalid date
+T0091,2026-01-27,C031,Accessories,2,200000,125,Semarang,E-Wallet,ERROR,Invalid discount
+T0085,2026-03-15,C037,Accessories,-2,250000,10,Yogyakarta,Cash,ERROR,Invalid quantity
+T0113,2026-03-25,C002,Monitor,1.5,1800000,15,Bandung,E-Wallet,ERROR,Invalid quantity
+T0105,2026-02-30,C028,Accessories,1,350000,15,Surabaya,Bank Transfer,ERROR,Invalid date
+T0081,2026-01-03,C017,Monitor,1,2500000,5,Bandung,E-Wallet,ERROR,Conflicting duplicate
+T0081,2026-01-03,C017,Monitor,2,2500000,5,Bandung,E-Wallet,ERROR,Conflicting duplicate
+T0119,2026-03-14,C005,,2,150000,10,Semarang,Bank Transfer,ERROR,Missing category | Invalid category
+T0108,2026-01-22,C008,Monitor,1,0,0,Semarang,Credit Card,ERROR,Invalid unit_price
+T0021,2026-02-11,C034,Laptop,5,7500000,0,Jakarta,Cash,ERROR,Conflicting duplicate

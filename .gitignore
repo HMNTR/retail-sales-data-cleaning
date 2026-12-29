@@ -2,18 +2,40 @@
 .venv/
 venv/
 env/
+ENV/
 
-# Python caches
+# Python caches & build artifacts
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Runtime outputs
+# Runtime outputs (sample_outputs/ is tracked intentionally)
 output/
+
+# Temporary, backup, and Office lock files
+*.tmp
+*.bak
+*.swp
+*.log
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Secrets, environment files, and credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*
 
 # OS files
 .DS_Store
 Thumbs.db
+Desktop.ini
