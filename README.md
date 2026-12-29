@@ -1,6 +1,6 @@
 # Retail Sales Data Cleaning & Quality Audit Pipeline
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-3.1.2-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-2.4.6-013243?logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
@@ -65,7 +65,7 @@ Naively dropping malformed rows or imputing missing financial values corrupts do
 
 | Technology | Verified Version | Purpose |
 | :--- | :---: | :--- |
-| **Python** | `3.11.15` (`3.10+` required) | Core runtime (`reportlab 5.x` requires Python `3.10+`) |
+| **Python** | `3.11.15` (`3.11+` required) | Core runtime (pinned `pandas 3.1.2`, `numpy 2.4.6`, `matplotlib 3.11.2`, `ipykernel 7.4.0`, `nbconvert 7.18.0` require Python `3.11+`) |
 | **pandas** | `3.1.2` | Tabular profiling, grouping, transformation, and CSV/Excel I/O |
 | **NumPy** | `2.4.6` | Numerical arrays, finiteness checks, and summary profiling |
 | **matplotlib** | `3.11.2` | Generation of embedded data quality charts (`180 DPI` PNG) |
@@ -230,7 +230,7 @@ Drawn directly from `dirty_sales_freelance_stage3.csv` with identifiers masked (
 ## Installation and Setup
 
 ### Prerequisites
-- Python `3.10+` (verified on Python `3.11.15`; `reportlab 5.x` requires Python `3.10+`)
+- Python `3.11+` (verified on Python `3.11.15`; pinned `pandas==3.1.2`, `numpy==2.4.6`, `matplotlib==3.11.2`, `ipykernel==7.4.0`, and `nbconvert==7.18.0` require Python `3.11+`)
 
 ### 1. Clone the Repository
 ```bash
@@ -278,8 +278,9 @@ Outputs are written to `output/` (or `output/run_<YYYYMMDD_HHMMSS_ffffff>/` if `
 
 ## Testing and Validation
 
-### Automated In-Notebook Acceptance Checks (`10 / 10 PASSED`)
-Executed automatically in **Section 7** on the reloaded CSV output:
+### Automated In-Notebook Validation & Regression Tests
+- **Missing-value & category regression tests (Section 4):** Automatically asserts consistent missing-value handling across `None`, `np.nan`, `pd.NA`, empty strings (`""`), whitespace-only strings (`"   "`), unsupported categories, and valid categories/variants across `category`, `date`, `quantity`, `unit_price`, and `discount` (28 assertions total).
+- **Post-serialization acceptance checks (`10 / 10 PASSED`, Section 7):** Executed automatically on the reloaded CSV output:
 1. `Source unchanged` (SHA-256 re-verification)
 2. `All source rows accounted once` (`108 + 14 + 3 = 125`)
 3. `Unique nonmissing cleaned IDs`
